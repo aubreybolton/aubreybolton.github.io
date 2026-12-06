@@ -7,18 +7,18 @@
 <meta name="description" content="Aubrey Bolton — Marketing &amp; Management Information Systems, University of Minnesota. Portfolio, experience, and freelance social media services.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="nav">
-  <a href="#top" class="nav__mark">AB</a>
+  <a href="#top" class="nav__mark">Aubrey Bolton</a>
   <nav class="nav__links">
     <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#services">Freelance</a>
-    <a href="#inquiries">Inquiries</a>
+    <a href="https://aubreybolton.github.io/portfolio/">Portfolio</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -27,21 +27,22 @@
 
   <!-- HERO -->
   <section class="hero">
-    <p class="place">Minneapolis, MN</p>
-    <h1 class="hero__name">Aubrey<br>Bolton</h1>
-    <p class="hero__tagline">Marketing strategy for the boardroom. Content strategy for the feed.</p>
-
-    <div class="chiprow" aria-hidden="true">
-      <span class="chip chip--navy">Strategy</span>
-      <span class="chip chip--pink">Content</span>
-      <span class="chip chip--navysoft">Analytics</span>
-      <span class="chip chip--ink">Systems</span>
+    <div class="hero__top">
+      <div class="hero__text">
+        <p class="place">Minneapolis, Minnesota</p>
+        <h1 class="hero__name">Aubrey<br>Bolton</h1>
+        <p class="hero__tagline">Marketing strategy for the boardroom. Content strategy for the feed.</p>
+      </div>
+      <figure class="hero__portrait">
+        <img src="assets/images/aubrey-headshot.jpg" alt="Portrait of Aubrey Bolton" width="400" height="400">
+      </figure>
     </div>
+
 
     <div class="hero__meta">
       <div>
         <span class="metalabel">Currently</span>
-        <p>Business Development Intern, Henkel Automotive &amp; E-Mobility</p>
+        <p>Lead Marketing &amp; Communications Intern, UMN Alumni Association. Business Analytics TA, Carlson School.</p>
       </div>
       <div>
         <span class="metalabel">Studying</span>
@@ -56,7 +57,6 @@
 
   <!-- ABOUT -->
   <section class="section" id="about">
-    <span class="tag tag--navy">About</span>
     <div class="section__grid">
       <h2>I work at the point where a brand story has to hold up under a spreadsheet.</h2>
       <div class="prose">
@@ -69,7 +69,6 @@
 
   <!-- EXPERIENCE -->
   <section class="section section--dark" id="experience">
-    <span class="tag tag--navysoft">Experience</span>
     <h2 class="section__title">Where I've worked</h2>
 
     <div class="explist">
@@ -109,26 +108,6 @@
             <p>Implemented digital marketing campaigns and created content across social platforms.</p>
           </li>
         </ul>
-
-        <div class="exp-stats">
-          <div class="exp-stat">
-            <span class="exp-stat__num">1.1M+</span>
-            <span class="exp-stat__label">Reach</span>
-          </div>
-          <div class="exp-stat">
-            <span class="exp-stat__num">100K+</span>
-            <span class="exp-stat__label">Content interactions</span>
-          </div>
-          <div class="exp-stat">
-            <span class="exp-stat__num">30K+</span>
-            <span class="exp-stat__label">Link clicks</span>
-          </div>
-          <div class="exp-stat">
-            <span class="exp-stat__num">4.7K+</span>
-            <span class="exp-stat__label">New follows</span>
-          </div>
-        </div>
-        <p class="exp-stats__note">Facebook &amp; Instagram, Aug 2023 – Sep 2026</p>
       </div>
 
       <div class="exp-org">
@@ -198,20 +177,6 @@
         </ul>
       </div>
 
-      <div class="exp-org">
-        <div class="exp-org__head">
-          <h3>Gopher Women's Lacrosse Club</h3>
-        </div>
-        <ul class="exp-roles">
-          <li class="exp-role">
-            <div class="exp-role__head">
-              <span class="exp-role__title">Social Media Coordinator</span>
-              <span class="exp-role__dates">May 2023 – Mar 2024</span>
-            </div>
-            <p>Managed the team's Instagram, keeping branding consistent across games and highlights.</p>
-          </li>
-        </ul>
-      </div>
 
       <div class="exp-org">
         <div class="exp-org__head">
@@ -246,30 +211,63 @@
     </div>
   </section>
 
+  <!-- RESULTS -->
+  <section class="section results" id="results">
+    <h2 class="section__title">Results</h2>
+    <p class="results__intro">How the University of Minnesota Alumni Association's Facebook and Instagram accounts have performed, straight from the analytics exports.</p>
+    <div class="results__stats">
+      <div class="stat"><span class="stat__num">1.1M+</span><span class="stat__label">Reach</span></div>
+      <div class="stat"><span class="stat__num">100K+</span><span class="stat__label">Content interactions</span></div>
+      <div class="stat"><span class="stat__num">30K+</span><span class="stat__label">Link clicks</span></div>
+      <div class="stat"><span class="stat__num">4.7K+</span><span class="stat__label">New follows</span></div>
+    </div>
+    <h3 class="results__sub">Year over year</h3>
+    <table class="yoy">
+  <caption class="sr-only">Year-by-year results for the Alumni Association Facebook and Instagram accounts</caption>
+  <thead>
+    <tr><th scope="col"><span class="sr-only">Metric</span></th><th scope="col">2023</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">2026 <span class="yoy__ytd">through Sep 12</span></th></tr>
+  </thead>
+  <tbody>
+    <tr><th scope="row">Reach</th><td data-label="2023" class="yoy__na"><span class="yoy__val">Not tracked</span></td><td data-label="2024"><span class="yoy__val">165,519</span><span class="yoy__bar" style="--w:29%"></span></td><td data-label="2025"><span class="yoy__val">377,443</span><span class="yoy__bar" style="--w:66%"></span></td><td data-label="2026 YTD"><span class="yoy__val">570,844</span><span class="yoy__bar" style="--w:100%"></span></td></tr>
+    <tr><th scope="row">Content interactions</th><td data-label="2023" class="yoy__na"><span class="yoy__val">Not tracked</span></td><td data-label="2024"><span class="yoy__val">4,819</span><span class="yoy__bar" style="--w:7%"></span></td><td data-label="2025"><span class="yoy__val">30,365</span><span class="yoy__bar" style="--w:46%"></span></td><td data-label="2026 YTD"><span class="yoy__val">65,478</span><span class="yoy__bar" style="--w:100%"></span></td></tr>
+    <tr><th scope="row">Link clicks</th><td data-label="2023"><span class="yoy__val">637</span><span class="yoy__bar" style="--w:3%"></span></td><td data-label="2024"><span class="yoy__val">1,751</span><span class="yoy__bar" style="--w:8%"></span></td><td data-label="2025"><span class="yoy__val">5,989</span><span class="yoy__bar" style="--w:27%"></span></td><td data-label="2026 YTD"><span class="yoy__val">22,597</span><span class="yoy__bar" style="--w:100%"></span></td></tr>
+    <tr><th scope="row">New follows</th><td data-label="2023"><span class="yoy__val">441</span><span class="yoy__bar" style="--w:23%"></span></td><td data-label="2024"><span class="yoy__val">961</span><span class="yoy__bar" style="--w:51%"></span></td><td data-label="2025"><span class="yoy__val">1,450</span><span class="yoy__bar" style="--w:77%"></span></td><td data-label="2026 YTD"><span class="yoy__val">1,877</span><span class="yoy__bar" style="--w:100%"></span></td></tr>
+  </tbody>
+</table>
+    <p class="results__note">Facebook and Instagram combined. Link clicks and follows are tracked from Aug 2023 (Instagram follows from Sep 2025); reach and content interactions from Sep 12, 2024. Figures are account-level totals from Meta analytics exports.</p>
+  </section>
+
   <!-- SERVICES / FREELANCE -->
   <section class="section services" id="services">
-    <span class="tag tag--ink-on-navy">Freelance</span>
     <div class="services__head">
       <h2 class="section__title">Social media help, without the guesswork.</h2>
-      <p class="services__intro">For small businesses and brands that don't have a marketing team yet — I bring the same content strategy and analytics I use managing five platforms for 500,000+ alumni, sized down to fit what you actually need.</p>
+      <p class="services__intro">For small businesses and brands that need content made, not just planned. I bring the same hands-on work I do for the University of Minnesota Alumni Association, sized to fit what you actually need.</p>
     </div>
 
     <div class="offers">
-      <div class="offer">
-        <h3>Content strategy &amp; calendars</h3>
-        <p>A posting plan grounded in your brand and goals, not just what's trending this week.</p>
+      <div class="offer offer--featured">
+        <h3>In-person content coverage</h3>
+        <p>I show up at your event, opening, or day-to-day and capture it as it happens, so you have fresh content to post right away.</p>
+        <ul class="offer__list">
+          <li>Instagram and Facebook Stories, live from the event</li>
+          <li>In-person photography</li>
+        </ul>
       </div>
       <div class="offer">
-        <h3>Social account management</h3>
-        <p>Day-to-day posting, captions, and community engagement across your platforms.</p>
+        <h3>Social posts</h3>
+        <p>Captions and posts written for each platform, in a voice that sounds like your brand.</p>
       </div>
       <div class="offer">
-        <h3>Analytics &amp; reporting</h3>
-        <p>Platform data turned into a plain-language monthly report on what's actually working.</p>
+        <h3>Graphics</h3>
+        <p>Post graphics and branded visuals designed to keep your feed consistent and recognizable.</p>
       </div>
       <div class="offer">
-        <h3>Brand voice &amp; positioning</h3>
-        <p>How your brand sounds and looks across channels, from bio line to caption style.</p>
+        <h3>Paid social posts</h3>
+        <p>Sponsored content for Facebook and Instagram, from the creative and copy through campaign setup.</p>
+      </div>
+      <div class="offer">
+        <h3>Video edits</h3>
+        <p>Raw footage cut into short, polished videos ready for Reels, Stories, and your feed.</p>
       </div>
     </div>
 
@@ -286,37 +284,29 @@
         <li>
           <span class="process__num">2</span>
           <div>
-            <h4>Custom plan</h4>
-            <p>I put together a content and posting plan built around what you actually need.</p>
+            <h4>Scope &amp; schedule</h4>
+            <p>We agree on what I will cover and create, the deliverables, and the dates.</p>
           </div>
         </li>
         <li>
           <span class="process__num">3</span>
           <div>
-            <h4>Execution &amp; reporting</h4>
-            <p>I run it, and you get regular, plain-language updates on how it's performing.</p>
+            <h4>Create &amp; deliver</h4>
+            <p>I capture and edit the content, and you get finished files ready to post.</p>
           </div>
         </li>
       </ol>
     </div>
 
-    <a href="#inquiries" class="btn btn--light">Start a conversation</a>
+    <a href="#inquiries" class="btn btn--dark">Start a conversation</a>
   </section>
 
   <!-- INQUIRIES -->
   <section class="section inquiries" id="inquiries">
-    <span class="tag tag--pink">Inquiries</span>
     <h2 class="section__title">Have a project in mind?</h2>
     <p class="inquiries__intro">Tell me a bit about your brand and what kind of help you're looking for — I'll follow up by email.</p>
 
-    <!--
-      Set up: create a free form at formspree.io, then replace
-      YOUR_FORM_ID below with the ID it gives you.
-    -->
-    <form class="inquiry-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-      <input type="text" name="_gotcha" style="position:absolute; left:-9999px;" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <input type="hidden" name="_subject" value="New inquiry from aubreybolton.github.io">
-
+    <form class="inquiry-form" id="inquiry-form">
       <div class="field">
         <label for="inq-name">Name</label>
         <input type="text" id="inq-name" name="name" required>
@@ -330,11 +320,12 @@
       <div class="field">
         <label for="inq-project">What do you need help with?</label>
         <select id="inq-project" name="project">
-          <option>Content strategy &amp; calendars</option>
-          <option>Social account management</option>
-          <option>Analytics &amp; reporting</option>
-          <option>Brand voice &amp; positioning</option>
-          <option>Not sure yet</option>
+          <option>In-person content coverage</option>
+          <option>Social posts</option>
+          <option>Graphics</option>
+          <option>Paid social posts</option>
+          <option>Video edits</option>
+          <option>A mix of these / not sure yet</option>
         </select>
       </div>
 
@@ -344,12 +335,34 @@
       </div>
 
       <button type="submit" class="btn btn--dark">Send inquiry</button>
+      <p class="inquiry-form__note">Opens in your email app, addressed to me, and nothing sends until you hit send there. No email app? Write to <a href="mailto:aub.bolt@gmail.com">aub.bolt@gmail.com</a> directly.</p>
     </form>
   </section>
 
+  <script>
+    document.getElementById('inquiry-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('inq-name').value;
+      var email = document.getElementById('inq-email').value;
+      var project = document.getElementById('inq-project').value;
+      var message = document.getElementById('inq-message').value;
+
+      var subject = 'New inquiry from ' + name;
+      var body =
+        'Name: ' + name + '\n' +
+        'Email: ' + email + '\n' +
+        'What they need help with: ' + project + '\n\n' +
+        'Message:\n' + message;
+
+      window.location.href =
+        'mailto:aub.bolt@gmail.com' +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(body);
+    });
+  </script>
+
   <!-- SKILLS -->
   <section class="section" id="skills">
-    <span class="tag tag--pink">Skills</span>
     <h2 class="section__title">How I work</h2>
     <div class="skills">
       <div class="skills__col">
@@ -375,7 +388,6 @@
 
   <!-- EDUCATION -->
   <section class="section section--dark" id="education">
-    <span class="tag tag--navysoft">Education</span>
     <h2 class="section__title">Education</h2>
     <div class="edu">
       <h3>University of Minnesota, Twin Cities</h3>
@@ -388,19 +400,20 @@
 
   <!-- CONTACT -->
   <section class="section contact" id="contact">
-    <span class="tag tag--navy">Contact</span>
     <h2>Let's talk.</h2>
-    <p class="prose">Whether you're hiring for a full-time role starting December 2026, or looking for help with your brand's social media, I'd love to hear from you.</p>
+    <p class="prose">Whether you're hiring for a full-time role after my December 2026 graduation, or looking for help with your brand's social media, I'd love to hear from you.</p>
     <div class="contact__links">
       <a href="mailto:aub.bolt@gmail.com" class="btn btn--dark">Email me</a>
-      <a href="https://www.linkedin.com/in/aubrey-bolton-158711243" class="btn btn--outline">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/aubrey-bolton-158711243" class="btn btn--outline" target="_blank" rel="noopener noreferrer">LinkedIn</a>
     </div>
+    <p class="contact__email">Or write directly: <a href="mailto:aub.bolt@gmail.com">aub.bolt@gmail.com</a></p>
   </section>
 
 </main>
 
 <footer class="footer">
-  <p>Aubrey Bolton — Minneapolis, MN</p>
+  <p>© 2026 Aubrey Bolton · Minneapolis, Minnesota</p>
+  <p class="footer__links"><a href="https://www.linkedin.com/in/aubrey-bolton-158711243" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:aub.bolt@gmail.com">Email</a></p>
 </footer>
 
 </body>
