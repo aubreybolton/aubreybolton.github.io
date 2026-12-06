@@ -883,3 +883,75 @@ h1, h2, h3, h4 {
 }
 
 .footer__links a:hover { text-decoration-color: var(--navy-900); }
+
+/* ---------------------------------------------
+   Refinement layer: quieter, more editorial
+--------------------------------------------- */
+body { font-size: 16.5px; line-height: 1.75; color: var(--navy-900); }
+
+/* nav: small caps-style links, restrained wordmark */
+.nav { padding-top: 1.35rem; padding-bottom: 1.35rem; }
+.nav__mark { font-size: 1.35rem; letter-spacing: 0.01em; }
+.nav__links { gap: 0.4rem 2.4rem; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; }
+
+/* buttons: refined, uppercase, hairline */
+.btn { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; padding: 1.05rem 2.2rem; border-radius: 0; }
+
+/* hero: smaller, calmer name; framed portrait */
+.hero { padding-top: clamp(4.5rem, 13vh, 8.5rem); }
+.hero__name { font-size: clamp(3.6rem, 9vw, 7rem); line-height: 0.98; letter-spacing: -0.015em; }
+.place { font-family: var(--body); font-style: normal; font-size: 0.72rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 2rem; }
+.hero__tagline { font-size: clamp(1.25rem, 2.2vw, 1.7rem); color: var(--mist); margin-top: 2.2rem; }
+.hero__portrait img { border-radius: 0; outline: 1px solid var(--navy-900); outline-offset: 12px; }
+.metalabel { font-family: var(--body); font-style: normal; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--navy-700); }
+.hero__meta { border-top-color: var(--navy-900); }
+.hero__meta p { font-size: 0.95rem; margin-top: 0.6rem; }
+
+/* section headings: numbered-style eyebrow rule instead of a pink dash */
+.section__title::before, .section__grid h2::before, .contact h2::before {
+  width: 28px; height: 1px; background: var(--navy-900); margin-bottom: 1.8rem;
+}
+.section--dark .section__title::before { background: var(--blush); }
+.section__title { font-size: clamp(2rem, 3.8vw, 2.9rem); margin-bottom: 3.2rem; }
+.section__grid h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+
+/* experience: tighter, hairline, small-caps dates */
+.exp-org { padding: 2.2rem 0; }
+.exp-org__head h3 { font-size: 1.35rem; }
+.exp-role__title { font-weight: 500; font-size: 0.98rem; }
+.exp-role__dates { font-family: var(--body); font-style: normal; font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--navy-400); }
+.exp-org__span { font-family: var(--body); font-style: normal; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; }
+
+/* results */
+.stat { border-top-color: var(--navy-900); }
+.stat__num { font-size: clamp(2.4rem, 4.4vw, 3.4rem); }
+.stat__label { font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.yoy thead th { font-family: var(--body); font-style: normal; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; }
+.yoy tbody th { font-weight: 500; }
+.yoy__bar { height: 2px; }
+.yoy__bar::after { background: var(--navy-900); }
+
+/* services: open hairline columns instead of white boxes */
+.offers { gap: 0 3rem; border-top: 1px solid var(--navy-900); margin-top: 3rem; }
+.offer { background: transparent; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 2rem 0 2.2rem; }
+.offer h3 { font-size: 1.45rem; }
+.offer--featured { background: var(--navy-950); border: 0; padding: 2.6rem 2.8rem; margin: 2.4rem 0 0.6rem; }
+.offer--featured h3 { font-size: 1.9rem; }
+.offers { border-top: 0; }
+.process__num { font-size: 1.6rem; }
+.process__title { font-size: 1.6rem; }
+.process { border-top-color: var(--navy-900); }
+
+/* form */
+.field label { font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--navy-700); }
+.field input, .field select, .field textarea { border-radius: 0; border-color: var(--navy-900); }
+
+/* skills / education / contact */
+.skills__col h3 { font-size: 1.5rem; }
+.contact h2 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+.footer { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; }
+
+/* portfolio cards */
+.portfolio-card, .portfolio-thumb, .portfolio-card img { border-radius: 0; }
+.kicker { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; border-bottom: 0; padding-bottom: 0; }
+.portfolio-thumb { font-family: var(--body); font-style: normal; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; }
