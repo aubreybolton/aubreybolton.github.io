@@ -984,3 +984,114 @@ body { font-size: 16.5px; line-height: 1.75; color: var(--navy-900); }
 
 .teaser__intro { color: var(--on-dark); max-width: 54ch; margin: -1.6rem auto 2.2rem; }
 .teaser .btn { display: inline-block; }
+
+/* =============================================
+   Theme v3: soft neutral, charcoal, rounded, pill
+   ============================================= */
+:root {
+  --paper: #F4F4F2;
+  --navy-950: #202124;
+  --navy-900: #1B1C1F;
+  --navy-700: #3A3C42;
+  --navy-400: #A7A9B0;
+  --mist: #5E6068;
+  --blush-wash: #F1E7EA;
+  --line: rgba(27, 28, 31, 0.12);
+  --display: "Outfit", "Hanken Grotesk", -apple-system, "Segoe UI", sans-serif;
+  --r: 22px;
+}
+body { background: var(--paper); }
+h1, h2, h3, h4 { font-weight: 500; letter-spacing: -0.02em; }
+.place, .hero__tagline, .exp-org__span, .exp-role__dates, .process__num, .yoy thead th, .edu__sub { font-style: normal; }
+
+/* pill buttons */
+.btn { border-radius: 999px; }
+.btn--dark { background: var(--navy-900); border-color: var(--navy-900); }
+.btn--outline { border-color: var(--navy-900); }
+.hero__link { text-decoration: none; padding: 1rem 0; border-bottom: 1px solid var(--navy-900); }
+
+/* floating pill nav */
+.nav {
+  top: 14px; margin: 14px auto 0; width: min(calc(100% - 2 * var(--gutter)), 1040px);
+  padding: 0.8rem 1.4rem 0.8rem 1.8rem; border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85); align-items: center;
+}
+.nav__mark { font-size: 1.15rem; font-weight: 500; letter-spacing: -0.01em; }
+.nav__links a:hover { text-decoration: none; opacity: 0.55; }
+
+/* hero as a large rounded dark card */
+.hero--card {
+  max-width: none; margin: 14px 14px 0; padding: clamp(3rem, 8vh, 5.5rem) max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))) clamp(2.5rem, 6vh, 4rem);
+  background: var(--navy-950); color: var(--paper); border-radius: 32px;
+}
+.hero--card .place { color: var(--navy-400); }
+.hero--card .hero__name { font-size: clamp(3.6rem, 10vw, 8rem); font-weight: 500; letter-spacing: -0.04em; line-height: 0.92; }
+.hero--card .hero__tagline { color: rgba(244, 244, 242, 0.78); font-size: clamp(1.15rem, 2vw, 1.5rem); max-width: 30ch; }
+.hero--card .hero__portrait img { border-radius: var(--r); outline: 0; aspect-ratio: 4 / 5; }
+.hero--card .btn--accent { background: var(--paper); border-color: var(--paper); color: var(--navy-900); }
+.hero--card .btn--accent:hover { background: var(--blush); border-color: var(--blush); }
+.hero--card .hero__link { color: var(--paper); border-bottom-color: rgba(244, 244, 242, 0.5); }
+
+.hero__stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(2.5rem, 6vh, 4rem);
+  border-top: 1px solid rgba(244, 244, 242, 0.18); padding-top: 2rem;
+}
+.hero__stats > div { padding-right: 1.5rem; }
+.hero__stats > div + div { padding-left: 2rem; border-left: 1px solid rgba(244, 244, 242, 0.18); }
+.hero__stats strong { display: block; font-family: var(--display); font-weight: 500; font-size: clamp(2.2rem, 4.4vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.05; }
+.hero__stats span { display: block; margin-top: 0.4rem; font-size: 0.88rem; color: rgba(244, 244, 242, 0.65); max-width: 26ch; }
+.hero--card .hero__meta { border-top-color: rgba(244, 244, 242, 0.18); margin-top: 2.5rem; }
+.hero--card .metalabel { color: var(--navy-400); }
+.hero--card .hero__meta p { color: rgba(244, 244, 242, 0.75); }
+@media (max-width: 720px) {
+  .hero--card { border-radius: 24px; margin: 10px 10px 0; }
+  .hero__stats { grid-template-columns: 1fr; gap: 1.4rem; }
+  .hero__stats > div + div { padding-left: 0; border-left: 0; }
+}
+
+/* social proof: rounded, lighter */
+.proof { border-top: 0; border-bottom: 0; padding: 3rem 0 0.5rem; }
+.proof__stat { display: none; }
+.proof__list { font-size: 1.15rem; font-weight: 500; letter-spacing: -0.01em; }
+
+/* section headings: no rule, bolder */
+.section__title::before, .section__grid h2::before, .contact h2::before { display: none; }
+.section__title { font-weight: 500; letter-spacing: -0.03em; }
+
+/* dark sections become inset rounded panels */
+.section--dark { margin: 14px; border-radius: 32px; }
+@media (max-width: 720px) { .section--dark { margin: 10px; border-radius: 24px; } }
+.section--dark .section__title::before { display: none; }
+
+/* services */
+.services { background: transparent; border: 0; }
+.offers { gap: 1.2rem; }
+.offer { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 2rem 2rem 2.2rem; }
+.offer--featured { background: var(--navy-950); margin: 0; border-radius: var(--r); padding: 2.6rem 2.6rem; }
+.offer__list li::before { background: var(--blush); }
+.process { border-top-color: var(--line); }
+.process__num { font-family: var(--display); font-size: 1.5rem; color: var(--navy-900); width: 2.4rem; height: 2.4rem; border: 1px solid var(--navy-900); border-radius: 50%; display: grid; place-items: center; line-height: 1; }
+
+/* experience rows */
+.exp-org__head h3 { letter-spacing: -0.02em; }
+.exp-role__dates { color: var(--blush); }
+
+/* results */
+.stat { border-top: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 1.5rem 1.6rem; }
+.stat__num { font-weight: 500; letter-spacing: -0.03em; }
+.yoy__bar { height: 4px; border-radius: 4px; overflow: hidden; }
+.yoy__bar::after { background: var(--navy-900); border-radius: 4px; }
+
+/* form + cards */
+.field input, .field select, .field textarea { border-radius: 14px; border-color: var(--line); }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--navy-900); }
+.portfolio-card { border-radius: var(--r); }
+.portfolio-thumb { border-radius: 0; }
+
+/* teaser + accent button on dark */
+.section--dark .btn--accent { background: var(--paper); border-color: var(--paper); color: var(--navy-900); }
+.section--dark .btn--accent:hover { background: var(--blush); border-color: var(--blush); }
+.btn--accent { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
+.btn--accent:hover { background: var(--navy-700); border-color: var(--navy-700); }
+.hero__portrait img { object-position: 45% 15%; }
+.footer { text-transform: none; letter-spacing: 0; font-size: 0.85rem; }
