@@ -955,3 +955,32 @@ body { font-size: 16.5px; line-height: 1.75; color: var(--navy-900); }
 .portfolio-card, .portfolio-thumb, .portfolio-card img { border-radius: 0; }
 .kicker { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; border-bottom: 0; padding-bottom: 0; }
 .portfolio-thumb { font-family: var(--body); font-style: normal; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; }
+
+/* ---------------------------------------------
+   Homepage structure: CTA, social proof, teaser
+--------------------------------------------- */
+:root { --rose: #A94F6C; --rose-dark: #8E3F59; }
+
+.btn--accent { background: var(--rose); border-color: var(--rose); color: #fff; }
+.btn--accent:hover { background: var(--rose-dark); border-color: var(--rose-dark); }
+
+.hero__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem 2rem; margin-top: 2.4rem; }
+.hero__link {
+  font-size: 0.72rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase;
+  text-decoration: underline; text-decoration-color: var(--blush); text-decoration-thickness: 2px; text-underline-offset: 6px;
+}
+.hero__link:hover { text-decoration-color: var(--navy-900); }
+
+.proof {
+  width: min(calc(100% - 2 * var(--gutter)), calc(var(--max) - 2 * var(--gutter))); margin: 0 auto; padding: 2.4rem 0;
+  border-top: 1px solid var(--navy-900); border-bottom: 1px solid var(--line);
+  display: grid; grid-template-columns: auto 1fr; gap: 1rem 3rem; align-items: baseline;
+}
+.proof__label { margin: 0; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--navy-700); }
+.proof__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 2.2rem; font-family: var(--display); font-size: 1.35rem; }
+.proof__stat { grid-column: 2; margin: 0; font-size: 0.85rem; color: var(--mist); }
+.proof__stat strong { font-weight: 600; color: var(--navy-900); }
+@media (max-width: 720px) { .proof { grid-template-columns: 1fr; } .proof__stat { grid-column: 1; } }
+
+.teaser__intro { color: var(--on-dark); max-width: 54ch; margin: -1.6rem auto 2.2rem; }
+.teaser .btn { display: inline-block; }
