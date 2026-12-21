@@ -1172,3 +1172,16 @@ body { font-size: 15.5px; line-height: 1.65; }
 .section--dark .offer, .section--dark .stat, .section--dark .portfolio-card { border-color: rgba(255,255,255,0.16); }
 .hero--card { border: 1px solid rgba(32,33,36,0.12); }
 .process__num { border-radius: 0 !important; }
+
+/* Proportion pass: compact service boxes, narrower measure */
+:root { --max: 1040px; }
+.services__head .section__title { max-width: none; margin-bottom: 0.8rem; }
+.offers { grid-template-columns: repeat(4, 1fr); gap: 0.9rem; margin-top: 1.6rem; }
+.offer { padding: 1rem 1.1rem; }
+.offer h3 { font-size: 1rem; line-height: 1.3; margin: 0; }
+.offer--featured { grid-column: 1 / -1; padding: 1.4rem 1.6rem; }
+.offer--featured h3 { font-size: 1.35rem; }
+.offer__list { margin-top: 0.9rem; padding-top: 0.9rem; gap: 0.4rem 2rem; font-size: 0.9rem; }
+.process { margin-top: 2.2rem; }
+@media (max-width: 900px) { .offers { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .offers { grid-template-columns: 1fr; } }
