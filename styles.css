@@ -1125,3 +1125,40 @@ h1, h2, h3, h4 { font-weight: 400; letter-spacing: -0.01em; }
 .field input, .field select, .field textarea { border-radius: 6px; }
 .process__num { border: 0; width: auto; height: auto; display: block; font-style: normal; font-size: 1.8rem; }
 @media (max-width: 720px) { .hero--card, .section--dark { border-radius: 14px; } }
+
+/* Size pass: smaller type and spacing */
+body { font-size: 15.5px; line-height: 1.65; }
+.nav__mark { font-size: 1.15rem; }
+.nav__links { font-size: 0.68rem; }
+.btn { font-size: 0.68rem; padding: 0.85rem 1.7rem; }
+.hero--card { padding-top: clamp(2.4rem, 6vh, 3.8rem); padding-bottom: clamp(2rem, 4vh, 3rem); }
+.hero--card .hero__name { font-size: clamp(2.8rem, 6.5vw, 4.8rem); }
+.hero__top { grid-template-columns: 1fr minmax(200px, 270px); gap: 2.2rem; }
+.hero__stats { margin-top: 2rem; padding-top: 1.4rem; }
+.hero__stats strong { font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.hero__stats span { font-size: 0.82rem; }
+.hero__meta { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 1.8rem; padding-top: 1.4rem; }
+.hero__meta p { font-size: 0.88rem; }
+.section { padding-top: clamp(3rem, 7vh, 4.5rem); padding-bottom: clamp(3rem, 7vh, 4.5rem); }
+.section__title { font-size: clamp(1.6rem, 2.8vw, 2.2rem); margin-bottom: 2rem; }
+.section__grid h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.prose p { font-size: 0.95rem; }
+.exp-org { padding: 1.5rem 0; }
+.exp-org__head h3 { font-size: 1.15rem; }
+.exp-role__title { font-size: 0.92rem; }
+.stat__num { font-size: clamp(1.9rem, 3.2vw, 2.5rem); }
+.offer h3 { font-size: 1.2rem; }
+.offer--featured h3 { font-size: 1.5rem; }
+.offer { padding: 1.5rem 1.6rem 1.7rem; }
+.offer--featured { padding: 1.9rem 2rem; }
+.process__title, .results__sub { font-size: 1.35rem; }
+.process__steps h4 { font-size: 1.1rem; }
+.process__num { font-size: 1.4rem; }
+.skills__col h3 { font-size: 1.25rem; }
+.edu h3 { font-size: 1.5rem; }
+.contact h2 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); }
+.proof { padding-top: 2rem; }
+.proof__list { font-size: 1.05rem; }
+.banner { margin-top: 2rem; }
+.banner img { aspect-ratio: 24 / 9; }
+@media (max-width: 720px) { .banner img { aspect-ratio: 4 / 3; } .hero--card .hero__name { font-size: 2.8rem; } }
