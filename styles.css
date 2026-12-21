@@ -1185,3 +1185,12 @@ body { font-size: 15.5px; line-height: 1.65; }
 .process { margin-top: 2.2rem; }
 @media (max-width: 900px) { .offers { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .offers { grid-template-columns: 1fr; } }
+
+/* Alignment pass: one column width, compact hero */
+.hero--card, .section--dark { width: min(calc(100% - 2 * var(--gutter)), var(--max)); margin-left: auto; margin-right: auto; box-sizing: border-box; }
+.hero--card { min-height: 0; padding-top: 2.2rem; padding-bottom: 1.8rem; }
+.hero__top { grid-template-columns: 1fr 200px; gap: 2rem; align-items: center; }
+.hero--card .hero__top img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; height: auto; }
+.hero--card .hero__name { font-size: clamp(2.4rem, 5vw, 3.8rem); }
+.banner img { aspect-ratio: 4 / 1; }
+@media (max-width: 720px) { .hero__top { grid-template-columns: 1fr; } .hero--card .hero__top img { max-width: 200px; } .banner img { aspect-ratio: 3 / 2; } }
