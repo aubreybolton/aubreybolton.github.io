@@ -1162,3 +1162,13 @@ body { font-size: 15.5px; line-height: 1.65; }
 .banner { margin-top: 2rem; }
 .banner img { aspect-ratio: 24 / 9; }
 @media (max-width: 720px) { .banner img { aspect-ratio: 4 / 3; } .hero--card .hero__name { font-size: 2.8rem; } }
+
+/* Professional pass: square corners, flat surfaces, quieter details */
+*, *::before, *::after { border-radius: 2px !important; }
+.nav { border-radius: 0 !important; box-shadow: none !important; }
+.hero--card, .section--dark, .offer, .offer--featured, .stat, .portfolio-card, .banner img, .hero__photo img, .hero__photo { box-shadow: none !important; }
+.btn { border-radius: 2px !important; letter-spacing: 0.08em; box-shadow: none !important; }
+.offer, .offer--featured, .stat, .portfolio-card, .field input, .field textarea, .field select { border: 1px solid rgba(32,33,36,0.14); }
+.section--dark .offer, .section--dark .stat, .section--dark .portfolio-card { border-color: rgba(255,255,255,0.16); }
+.hero--card { border: 1px solid rgba(32,33,36,0.12); }
+.process__num { border-radius: 0 !important; }
